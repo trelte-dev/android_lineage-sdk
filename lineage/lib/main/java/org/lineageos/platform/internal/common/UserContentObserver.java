@@ -34,7 +34,7 @@ public abstract class UserContentObserver extends ContentObserver {
 
     private IUserSwitchObserver mUserSwitchObserver = new IUserSwitchObserver.Stub() {
         @Override
-        public void onBeforeUserSwitching(int newUserId, IRemoteCallback reply)
+        public void onBeforeUserSwitching(int newUserId)
                 throws RemoteException {
         }
         @Override
